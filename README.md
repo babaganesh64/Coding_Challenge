@@ -1,10 +1,10 @@
 # 💻 Coding Challenges & Practice
 
-A centralized archive of my daily programming practice, focusing on software mechanics, core concepts, and architecture through **Real-World Problem Statements** sourced from various platforms.
+A centralized archive of my regular programming practice, focusing on software mechanics, core concepts, and architecture through **Real-World Problem Statements** sourced from various platforms.
 
 ## 🎯 Current Focus: Java
 
-I am currently using **Java** to master foundational algorithms, data structures, and problem-solving logic. The primary goal is to build strong muscle memory for standard programming patterns and software design.
+I am currently using **Java** to master foundational algorithms, Basic data structures, and problem-solving logic. The primary goal is to build strong muscle memory for standard programming patterns and software design.
 
 ## How I Work
 * **Regular Practice:** I am committed to regular practice. Even if it's just refactoring code, adding comments, or solving one logic puzzle, I want to push something every day to maintain momentum.
